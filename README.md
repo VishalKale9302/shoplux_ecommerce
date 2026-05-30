@@ -5,6 +5,7 @@ A modern, full-featured e-commerce platform built with **React JS + Vite**, stat
 ## 🚀 Live Demo
 
 Deploy to Vercel(see deployment section below).
+shoplux-ecommerce-beige.vercel.app
 
 ---
 
@@ -141,4 +142,4 @@ src/
 Built as part of the React JS Intern Assessment Task.
 
 Name- Vishal Kale
-Github- 
+Github- https://github.com/VishalKale9302
